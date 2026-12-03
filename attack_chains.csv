@@ -1,0 +1,16 @@
+chain,domain,tempo,stage,signature_id,detection,technique_ref,sensor,alerts,start_offset_min
+CHAIN-A,SPACE,fast,1,SP-101,Sweep of ground-station gateway ports and link parameters,T1595,NIDS,10,0
+CHAIN-A,SPACE,fast,2,SP-201,Exploit attempt against TT&C gateway management service,T1190,NIDS,14,10
+CHAIN-A,SPACE,fast,3,SP-301,Operator account used from unusual network path,T1078,Auth-log,16,22
+CHAIN-A,SPACE,fast,4,SP-401,Unsigned or replayed telecommand frame observed,Space cmd-spoofing (generic),RF-monitor,20,34
+CHAIN-A,SPACE,fast,5,SP-501,Telemetry integrity deviation vs orbit-model baseline,T1565,Telemetry-analytics,24,46
+CHAIN-B,5G,fast,1,NG-101,Probing of O-RAN E2/O1 management interfaces,T1595,NIDS,10,0
+CHAIN-B,5G,fast,2,NG-201,Unauthorised xApp onboarding attempt at near-RT RIC,T1190,RIC-audit,14,10
+CHAIN-B,5G,fast,3,NG-301,Cross-slice access attempt by out-of-slice identity,T1599,SBA-monitor,16,22
+CHAIN-B,5G,fast,4,NG-401,PFCP/N4 session modification from non-SMF source,T1557,PFCP-monitor,20,34
+CHAIN-B,5G,fast,5,NG-501,Slice SLA degradation with anomalous egress volume,T1048,NWDAF,24,46
+CHAIN-C,C2,slow,1,C2-101,Password-spray pattern against identity provider,T1110,IdP-log,8,0
+CHAIN-C,C2,slow,2,C2-201,Vendor API token used outside contracted scope,T1078,API-gateway,12,40
+CHAIN-C,C2,slow,3,C2-301,Build artifact hash mismatch in release pipeline,T1195.002,SBOM-verifier,14,90
+CHAIN-C,C2,slow,4,C2-401,Forged or replayed auth token accepted by C2 gateway,T1550,IdP-log,16,140
+CHAIN-C,C2,slow,5,C2-501,Privileged C2 API call outside operator role baseline,T1078,API-gateway,20,190

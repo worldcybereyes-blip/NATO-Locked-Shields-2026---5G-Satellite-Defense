@@ -1,0 +1,19 @@
+asset,group,criticality_1_to_5,hot_standby_peer,domain,role
+SAT-GS-01,SPACE,5,SAT-GS-02,military,LEO ground station RF/IP gateway (tasking)
+SAT-GS-02,SPACE,5,SAT-GS-01,military,LEO ground station RF/IP gateway (standby)
+SAT-GS-03,SPACE,4,SAT-GS-04,civil,Commercial ground station (dual-use lease)
+SAT-GS-04,SPACE,4,SAT-GS-03,civil,Commercial ground station (dual-use lease)
+SAT-TTC-GW,SPACE,5,,dual-use,TT&C command gateway (no hot standby)
+SAT-MCC,SPACE,5,,military,Satellite mission control
+5G-AMF-01,5G,4,,dual-use,Access and mobility function
+5G-SMF-01,5G,4,,dual-use,Session management function
+5G-UPF-01,5G,5,5G-UPF-02,military,UPF - URLLC/C2 slice
+5G-UPF-02,5G,5,5G-UPF-01,military,UPF - URLLC/C2 slice (standby)
+5G-UPF-03,5G,3,,civil,UPF - eMBB civilian slice
+5G-NSSF-01,5G,4,,dual-use,Network slice selection function
+5G-RIC-01,5G,4,,dual-use,Open RAN near-RT RIC
+C2-IDP-01,C2,5,C2-IDP-02,military,Identity provider (primary)
+C2-IDP-02,C2,5,C2-IDP-01,military,Identity provider (secondary)
+C2-API-GW,C2,4,,military,C2 API gateway
+C2-CICD-01,C2,2,,military,Software build/release pipeline
+VENDOR-PROXY,C2,3,,dual-use,Vendor/partner API proxy
